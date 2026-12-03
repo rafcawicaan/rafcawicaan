@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 54" width="840" height="54" role="presentation">
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .d1 { animation: wave 1.8s ease-in-out 0s infinite; }
+    .d2 { animation: wave 1.8s ease-in-out 0.25s infinite; }
+    .d3 { animation: wave 1.8s ease-in-out 0.5s infinite; }
+    @keyframes wave { 0%, 100% { opacity: 0.25; } 50% { opacity: 1; } }
+  </style>
+  <rect x="1" y="1" width="838" height="52" rx="10" fill="#0d1117" stroke="#21262d" stroke-width="1" />
+  <circle class="d1" cx="26" cy="27" r="2.5" fill="#39d353" />
+  <circle class="d2" cx="36" cy="27" r="2.5" fill="#39d353" />
+  <circle class="d3" cx="46" cy="27" r="2.5" fill="#58a6ff" />
+  <text x="64" y="30.5" class="mono" font-size="10.5" fill="#8b949e" letter-spacing="1.2">
+    CRAFTED WITH PRECISION · @RAFCAWICAAN
+  </text>
+  <text x="814" y="30.5" text-anchor="end" class="mono" font-size="10" fill="#6e7681" letter-spacing="1">
+    END OF TRANSMISSION
+  </text>
+</svg>
