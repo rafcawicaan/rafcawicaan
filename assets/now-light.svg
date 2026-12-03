@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 94" width="840" height="94" role="img" aria-label="Current Focus and Design Ethos">
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .pulse { transform-origin: 28px 30px; animation: ping 2.4s ease-out infinite; }
+    @keyframes ping { 0% { transform: scale(1); opacity: 0.75; } 85%, 100% { transform: scale(2.5); opacity: 0; } }
+  </style>
+
+  <rect x="1" y="1" width="410" height="92" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1" />
+  <circle class="pulse" cx="28" cy="30" r="3.5" fill="#1a7f37" />
+  <circle cx="28" cy="30" r="3" fill="#1a7f37" />
+  <text x="42" y="33.5" class="mono" font-size="10" fill="#1a7f37" letter-spacing="1.4">NOW BUILDING</text>
+  <text x="24" y="57" class="sans" font-size="13" font-weight="600" fill="#1f2328">Full-stack web &amp; workflow systems</text>
+  <text x="24" y="75" class="mono" font-size="10.5" fill="#57606a">CodeIgniter 4 · Vue · PDF/Document pipelines</text>
+
+  <rect x="429" y="1" width="410" height="92" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1" />
+  <g transform="translate(456, 30)">
+    <circle cx="0" cy="0" r="6" fill="none" stroke="#0969da" stroke-width="1" stroke-dasharray="2 2">
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="10s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="0" cy="0" r="2" fill="#0969da" />
+  </g>
+  <text x="470" y="33.5" class="mono" font-size="10" fill="#0969da" letter-spacing="1.4">DESIGN ETHOS</text>
+  <text x="452" y="57" class="sans" font-size="13" font-weight="600" fill="#1f2328">Minimal layouts, intentional motion</text>
+  <text x="452" y="75" class="mono" font-size="10.5" fill="#57606a">Clean typography · Zero clutter · Micro-details</text>
+</svg>

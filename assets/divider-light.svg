@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 24" width="840" height="24" role="presentation">
+  <defs>
+    <linearGradient id="packetL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1a7f37" stop-opacity="0" />
+      <stop offset="50%" stop-color="#1a7f37" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#0969da" stop-opacity="0" />
+    </linearGradient>
+    <style>
+      .travel { stroke-dasharray: 90 840; animation: glide 4.5s linear infinite; }
+      .node { transform-origin: 420px 12px; animation: beat 2.6s ease-in-out infinite; }
+      @keyframes glide { 0% { stroke-dashoffset: 930; } 100% { stroke-dashoffset: 0; } }
+      @keyframes beat { 0%, 100% { opacity: 0.45; transform: scale(0.9); } 50% { opacity: 1; transform: scale(1.15); } }
+    </style>
+  </defs>
+  <line x1="0" y1="12" x2="840" y2="12" stroke="#eaeef2" stroke-width="1" />
+  <line class="travel" x1="0" y1="12" x2="840" y2="12" stroke="url(#packetL)" stroke-width="1.5" stroke-linecap="round" />
+  <polygon class="node" points="420,8 424,12 420,16 416,12" fill="#1a7f37" />
+</svg>

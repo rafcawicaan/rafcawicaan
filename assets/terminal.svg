@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 235" width="420" height="235" role="img" aria-label="Developer Terminal Telemetry">
+  <defs>
+    <linearGradient id="sparkFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#39d353" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#39d353" stop-opacity="0" />
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .cur { animation: blink 1.05s steps(1, end) infinite; }
+      .l1 { animation: reveal 0.5s ease-out 0.1s both; }
+      .l2 { animation: reveal 0.5s ease-out 0.35s both; }
+      .l3 { animation: reveal 0.5s ease-out 0.6s both; }
+      .l4 { animation: reveal 0.5s ease-out 0.85s both; }
+      .spark { stroke-dasharray: 180; animation: draw 3.5s ease-in-out infinite alternate; }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      @keyframes reveal { from { opacity: 0; transform: translateX(-4px); } to { opacity: 1; transform: translateX(0); } }
+      @keyframes draw { 0% { stroke-dashoffset: 60; } 100% { stroke-dashoffset: 0; } }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="418" height="233" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1" />
+
+  <!-- Terminal Header -->
+  <path d="M1 11a10 10 0 0 1 10-10h398a10 10 0 0 1 10 10v22H1V11z" fill="#161b22" />
+  <line x1="1" y1="33" x2="419" y2="33" stroke="#21262d" stroke-width="1" />
+  <circle cx="18" cy="17" r="4" fill="#30363d" />
+  <circle cx="32" cy="17" r="4" fill="#30363d" />
+  <circle cx="46" cy="17" r="4" fill="#39d353" />
+  <text x="210" y="20.5" text-anchor="middle" class="mono" font-size="10" fill="#8b949e" letter-spacing="0.8">raf@baras: ~/profile</text>
+
+  <!-- Mini Sparkline Top-Right -->
+  <g transform="translate(310, 44)">
+    <polygon points="0,22 14,17 28,19 42,10 56,13 70,5 84,8 92,3 92,26 0,26" fill="url(#sparkFill)" />
+    <polyline class="spark" points="0,22 14,17 28,19 42,10 56,13 70,5 84,8 92,3" fill="none" stroke="#39d353" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="92" cy="3" r="2.2" fill="#39d353" />
+  </g>
+
+  <!-- Terminal Lines -->
+  <g class="l1">
+    <text x="18" y="60" class="mono" font-size="11" fill="#39d353">$</text>
+    <text x="32" y="60" class="mono" font-size="11" fill="#e6edf3">whoami</text>
+    <text x="32" y="77" class="mono" font-size="10.5" fill="#8b949e">raf.cawicaan · junior developer</text>
+  </g>
+
+  <g class="l2">
+    <text x="18" y="103" class="mono" font-size="11" fill="#39d353">$</text>
+    <text x="32" y="103" class="mono" font-size="11" fill="#e6edf3">cat location.txt</text>
+    <text x="32" y="120" class="mono" font-size="10.5" fill="#8b949e">baras, rizal, ph (utc+8)</text>
+  </g>
+
+  <g class="l3">
+    <text x="18" y="146" class="mono" font-size="11" fill="#39d353">$</text>
+    <text x="32" y="146" class="mono" font-size="11" fill="#e6edf3">cat stack.cfg</text>
+    <text x="32" y="163" class="mono" font-size="10.5" fill="#58a6ff">php · codeigniter · vue · python · java</text>
+  </g>
+
+  <g class="l4">
+    <text x="18" y="189" class="mono" font-size="11" fill="#39d353">$</text>
+    <text x="32" y="189" class="mono" font-size="11" fill="#e6edf3">echo $ETHOS</text>
+    <text x="32" y="206" class="mono" font-size="10.5" fill="#8b949e">"minimal surface, high craft"</text>
+  </g>
+
+  <text x="18" y="224" class="mono" font-size="11" fill="#39d353">$</text>
+  <rect class="cur" x="32" y="214" width="6.5" height="12" rx="1" fill="#39d353" />
+</svg>
